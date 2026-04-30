@@ -2,4 +2,4 @@
 Portfólio pessoal desenvolvido com base no tutorial do Gustavo Campelo da WebHub, focado em responsividade, animações organização de código e boas práticas de desenvolvimento front-end. 
 
 ## 📸 Layout preview
-<img src="./img/layout.png">
+![Project Preview](./img/layout.png)
